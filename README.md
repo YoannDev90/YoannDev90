@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/YoannDev90/YoannDev90/obtainium/apps.json
 In Obtainium: Settings -> Import/Export -> Import from URL, then paste the URL above.
 The import adds the apps but does not install them.
 
-62 apps:
+63 apps:
 
 - AnkiDroid - https://github.com/ankidroid/Anki-Android
 - App Manager - https://github.com/MuntashirAkon/AppManager
@@ -51,6 +51,7 @@ The import adds the apps but does not install them.
 - Outspoke - https://github.com/minburg/outspoke
 - PairFree - https://github.com/Omega-Destroyer/PairFree
 - PDF Toolkit - https://github.com/Karna14314/Pdf_Tools
+- Peristyle - https://github.com/Hamza417/Peristyle
 - PlainApp - https://github.com/plainhub/plain-app
 - Prism File Explorer - https://github.com/Raival-e/Prism-File-Explorer
 - Qalculate! - https://github.com/jherkenhoff/qalculate-android
