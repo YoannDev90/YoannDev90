@@ -1835,7 +1835,7 @@
     },
     {
       "id": "com.yubico.yubioath",
-      "url": "https://github.com/Yubico/yubioath-android",
+      "url": "https://github.com/Yubico/yubioath-flutter",
       "author": "Yubico",
       "name": "Yubico Authenticator",
       "installedVersion": null,

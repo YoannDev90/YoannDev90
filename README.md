@@ -72,4 +72,4 @@ The import adds the apps but does not install them.
 - wmKeyboard - https://github.com/wasi-master/wmkeyboard
 - Xed-Editor - https://github.com/Xed-Editor/Xed-Editor
 - YTDLnis - https://github.com/deniscerri/ytdlnis
-- Yubico Authenticator - https://github.com/Yubico/yubioath-android
+- Yubico Authenticator - https://github.com/Yubico/yubioath-flutter
